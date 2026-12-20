@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio – Aris Beglerbegovic</title>
+  <meta name="description" content="Lični portfolio s prijavom putem Google računa (Firebase Authentication).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#">Aris Beglerbegovic</a>
+
+    <!-- Vidljivo samo kad je korisnik prijavljen -->
+    <div id="user-box" class="user-box" hidden>
+      <img id="user-photo" class="avatar" alt="" width="40" height="40" referrerpolicy="no-referrer">
+      <div class="user-text">
+        <strong id="user-name"></strong>
+        <span id="user-email"></span>
+      </div>
+      <button id="logout-btn" class="btn btn-ghost" type="button">Odjava</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- JAVNI DIO: vidi ga svako -->
+    <section id="gate" class="gate">
+      <h1>Portfolio<br>Aris Beglerbegovic</h1>
+      <p class="lead">
+        Moji projekti su dostupni samo prijavljenim posjetiteljima.
+        Prijavi se i pogledaj ih.
+      </p>
+
+      <div class="actions">
+        <button id="google-btn" class="btn btn-primary" type="button">Prijavi se putem Googlea</button>
+        <button id="facebook-btn" class="btn btn-secondary" type="button" hidden>Prijavi se putem Facebooka</button>
+      </div>
+      <p id="auth-error" class="error" role="alert" hidden></p>
+
+      <ul class="locked-grid" aria-hidden="true">
+        <li class="locked-card">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <span class="bar bar-long"></span><span class="bar"></span>
+        </li>
+        <li class="locked-card">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <span class="bar bar-long"></span><span class="bar"></span>
+        </li>
+        <li class="locked-card">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <span class="bar bar-long"></span><span class="bar"></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ZAŠTIĆENI DIO: vidljiv tek nakon prijave -->
+    <section id="portfolio" class="portfolio" hidden>
+      <h2 id="welcome"></h2>
+      <p class="lead">Ovo su moji odabrani projekti. Zvjezdicom možeš označiti one koji ti se sviđaju.</p>
+
+      <div id="filters" class="filters" role="group" aria-label="Filtriranje projekata"></div>
+      <div id="projects" class="projects"></div>
+
+      <div class="contact">
+        <h3>Kontakt</h3>
+        <p>Pitanja o projektima? Piši na <a href="mailto:aris.beglerbegovic@gmail.com">aris.beglerbegovic@gmail.com</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Seminarski rad iz Softverskog inženjerstva · HTML, CSS, JavaScript i Firebase Authentication</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
