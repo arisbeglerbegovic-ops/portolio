@@ -44,7 +44,7 @@ firebase.json  postavke za Firebase Hosting
 
 ## Live verzija
 
-https://TVOJ-USERNAME.github.io/NAZIV-REPOA/
+https://arisbeglerbegovic-ops.github.io/portolio/
 
 ## Napomene o sigurnosti
 
